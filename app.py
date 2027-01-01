@@ -38,4 +38,4 @@ if st.button("Extract Invoice Data"):
         st.success("Total validated successfully")
     else:
         st.error(data["validation"])
-st.download_button("Download Excel CSV", df.to_csv(index=False), "invoice.csv", "text/csv")
+st.download_button("Download Excel CSV", df.to_csv(index=False), "invoice.csv", "text/csv") if 'df' in locals() else None
