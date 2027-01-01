@@ -1,4 +1,6 @@
 # AI Invoice Automation for SMEs
+## Live Demo
+https://ai-invoice-automation-sme.streamlit.app
 
 AI-powered system to automate invoice processing for small and medium businesses.
 
