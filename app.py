@@ -18,7 +18,7 @@ def num(pattern):
 if st.button("Extract Invoice Data"):
     subtotal = num(r"Subtotal:\s*([\d,.]+)")
     tax = num(r"Tax:\s*([\d,.]+)")
-    total = num(r"(?:^|\n)Total:\s_([\d,.]+)")
+    total = num(r"(?<!Sub)Total:\s*([\d,.]+)")
     ok = abs((subtotal + tax) - total) < 0.01
     st.session_state.df = pd.DataFrame([{
         "invoice_no": find(r"Invoice No:\s*(.+)"),
